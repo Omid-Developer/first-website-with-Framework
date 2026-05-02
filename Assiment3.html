@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nieuws Website</title>
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Custom color overrides to match your original design */
+        .bg-orange { background-color: rgb(252, 135, 89); }
+        .bg-red { background-color: rgb(243, 4, 24); }
+    </style>
+</head>
+<body class="bg-orange">
+    <!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+    <div class="container">
+        <!-- Logo/Brand -->
+        <a class="navbar-brand fw-bold" href="#">NOS <span class="text-danger">LIVE</span></a>
+        
+        <!-- Mobile Toggle Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Binnenland</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Buitenland</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Sport</a>
+                </li>
+            </ul>
+            
+            <!-- Search Bar (Optional) -->
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Zoeken..." aria-label="Search">
+                <button class="btn btn-outline-light" type="submit">Zoek</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+    <div class="container py-4">
+        <!-- Header Section -->
+        <header class="mb-4">
+            <h1 class="bg-red text-white p-3 rounded shadow-sm">NOS Nieuws • vandaag, 05:16</h1>
+        </header>
+
+        <div class="row">
+            <div class="col-md-8">
+                <!-- Main Content Card -->
+                <div class="card mb-4 shadow">
+                    <img src="1024.jpg" class="card-img-top" alt="Trump">
+                    <div class="card-body">
+                        <h2 class="card-title text-white bg-primary p-2">
+                            De Amerikaanse president Trump zegt dat het bestand met Iran wordt verlengd.
+                        </h2>
+                        <p class="card-text fs-5">
+                            De Amerikaanse president Trump zegt dat het bestand met Iran wordt verlengd. Het tijdelijke staakt-het-vuren blijft gelden totdat Iran een tegenvoorstel heeft gedaan "en gesprekken zijn voltooid", aldus Trump op sociale media. 
+                        </p>
+                        <a href="https://nos.nl/artikel/2611510-trump-verlengt-eenzijdig-bestand-met-iran-geen-nieuwe-aanvallen-gemeld" 
+                           target="_blank" class="btn btn-dark">Continue the news</a>
+                    </div>
+                </div>
+
+                <!-- Negotiations Info -->
+                <div class="bg-light p-4 rounded shadow-sm mb-4">
+                    <h3>Is de uitkomst van deze onderhandelingen bekend?</h3>
+                    <dl class="row">
+                        <dt class="col-sm-4">De onderhandelingen</dt>
+                        <dd class="col-sm-8">Het is mogelijk</dd>
+                        
+                        <dt class="col-sm-4">Mislukking</dt>
+                        <dd class="col-sm-8">Als ze de voorwaarden niet accepteren</dd>
+                    </dl>
+                </div>
+            </div>
+
+            <!-- Sidebar / Summary -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm p-3 mb-4">
+                    <h2 class="h4">Samenvatting</h2>
+                    <ul class="list-group list-group-flush mb-3">
+                        <li class="list-group-item">Vance niet naar Pakistan</li>
+                        <li class="list-group-item">Straat van Hormuz</li>
+                    </ul>
+                    
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="yes">
+                        <label class="form-check-label" for="yes">Yes</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="no">
+                        <label class="form-check-label" for="no">No</label>
+                    </div>
+                    <button class="btn btn-outline-primary mt-3 w-100">Click Me</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- News Table -->
+        <div class="table-responsive bg-white p-3 rounded shadow-sm mb-4">
+            <table class="table table-striped table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Het Nieuws</th>
+                        <th>Intern</th>
+                        <th>Buitenlander</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Nieuws van de dag</td>
+                        <td>Het weer</td>
+                        <td>Politiek</td>
+                    </tr>
+                    <tr>
+                        <td>Het nieuws van gisteren</td>
+                        <td>Sport</td>
+                        <td>Het weer</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Newsletter Form -->
+        <div class="bg-light p-5 rounded shadow">
+            <h2 class="mb-3">Abonneer u op de nieuwsbrief</h2>
+            <form>
+                <div class="row mb-3">
+                    <div class="col">
+                        <label class="form-label">Voornaam</label>
+                        <input type="text" class="form-control" placeholder="Voornaam">
+                    </div>
+                    <div class="col">
+                        <label class="form-label">Achternaam</label>
+                        <input type="text" class="form-control" placeholder="Achternaam">
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Email address</label>
+                    <input type="email" class="form-control" placeholder="naam@voorbeeld.nl">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Wachtwoord</label>
+                    <input type="password" class="form-control">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label d-block">Geslacht</label>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="gender" id="man">
+                        <label class="form-check-label" for="man">Man</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="gender" id="vrouw">
+                        <label class="form-check-label" for="vrouw">Mevrouw</label>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary px-5">Stuur</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Bootstrap Bundle with Popper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
